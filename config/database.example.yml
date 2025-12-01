@@ -1,0 +1,34 @@
+# ============================================================================
+# Database Configuration Template
+# ============================================================================
+# Copy this file to database.yml and fill in your actual credentials
+# NEVER commit database.yml to version control!
+# ============================================================================
+
+development:
+  host: localhost
+  port: 5432
+  database: portfolio_dev
+  username: your_username
+  # password: your_password_here
+  # Or use environment variable: password: <%= ENV['DB_PASSWORD'] %>
+
+production:
+  host: <%= ENV['DB_HOST'] || 'localhost' %>
+  port: <%= ENV['DB_PORT'] || 5432 %>
+  database: <%= ENV['DB_NAME'] || 'portfolio_prod' %>
+  username: <%= ENV['DB_USER'] || 'portfolio_user' %>
+  password: <%= ENV['DB_PASSWORD'] %>
+  # SSL mode for production
+  sslmode: require
+
+# ============================================================================
+# Environment Variables (set these on your server):
+# ============================================================================
+# DB_HOST=your_server_ip
+# DB_PORT=5432
+# DB_NAME=portfolio_prod
+# DB_USER=portfolio_user
+# DB_PASSWORD=your_secure_password
+# ============================================================================
+
